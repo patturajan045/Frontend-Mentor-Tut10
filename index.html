@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body class="body">
+
+  <!-- Success message end -->
+
+  <div class="newsletter-Content d-flex justify-content-center align-items-center">
+    <div class="card border-0 shadow" style="max-width: 1000px;">
+      <div class="card-body">
+        <div class="row g-3 align-items-center">
+
+          <!-- IMAGE COLUMN -->
+          <div
+            class="col-12 col-md-5 col-lg-6 d-flex justify-content-center align-items-center order-1 order-md-2 image-wrapper">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="assets/images/illustration-sign-up-desktop.svg">
+              <source media="(min-width: 600px)" srcset="assets/images/illustration-sign-up-tablet.svg">
+              <img src="./assets/images/illustration-sign-up-mobile.svg" alt="Responsive Image" class="img-fluid w-100">
+            </picture>
+          </div>
+
+          <!-- CONTENT COLUMN -->
+          <div class="col-md-5 order-2 order-md-1 p-5">
+            <h1 class="fw-bold">Stay updated!</h1>
+            <p class="text-muted">
+              Join 60,000+ product managers receiving monthly updates on:
+            </p>
+
+            <div class="Newsletter-Subcontent d-flex flex-column">
+
+              <div class="news-item d-flex gap-3 mb-3">
+                <img src="./assets/images/icon-list.svg" class="news-icon">
+                <p>Product discovery and building what matters</p>
+              </div>
+
+              <div class="news-item d-flex gap-3 mb-3">
+                <img src="./assets/images/icon-list.svg" class="news-icon">
+                <p>Measuring to ensure updates are a success</p>
+              </div>
+
+              <div class="news-item d-flex gap-3 mb-3">
+                <img src="./assets/images/icon-list.svg" class="news-icon">
+                <p>And much more!</p>
+              </div>
+
+              <form id="newsletterForm">
+                <div class="mb-3">
+                  <label for="exampleInputEmail1" class="form-label">Email address</label>
+                  <small class="text-danger d-none" id="emailError">Valid email required</small>
+                  <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                </div>
+
+                <button type="submit" class="submitButton" id="submitButton">Subscribe to monthly newsletter</button>
+              </form>
+
+
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="submission-card d-flex d-none flex-column justify-content-center align-items-center">
+    <div class="card border-radius-2" style="width: 450px;">
+      <div class="card-body p-5">
+        <img src="./assets/images/icon-list.svg" alt="" srcset="" width="80px">
+        <h1 class="fw-bold mt-4">Thanks for <br> subscribing!</h1>
+        <p class="fw-bold mt-3">A confirmation email has been sent to ash@loremcompany.com.
+          Please open it and click the button inside to confirm your subscription.</p>
+        <button class="dismissButton" id="dismissButton" type="button">Dismiss message</button>
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="./main.js"></script>
+
+</html>
